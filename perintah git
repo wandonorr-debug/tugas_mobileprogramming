@@ -1,0 +1,9 @@
+git config --global user.name "wandono"
+git init
+git add
+git commit
+git log
+git checkout
+git show
+git status
+
